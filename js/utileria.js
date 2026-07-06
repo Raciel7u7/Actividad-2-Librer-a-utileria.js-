@@ -14,9 +14,10 @@ function validarCorreo(correo) {
  * @returns {boolean} True si contiene solo letras
  */
 function soloLetras(cadena) {
-    const regexLetras = /^[A-Za-zÁÉÍÓÚáéíóúÑñ]+$/;
+    const regexLetras = /^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+$/;
     return regexLetras.test(cadena);
 }
+
 
 /**
  * Valida si la longitud de un número no excede un límite establecido

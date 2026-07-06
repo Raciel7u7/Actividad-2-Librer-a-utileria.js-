@@ -9,6 +9,9 @@ document.addEventListener("DOMContentLoaded", () => {
         const correoValido = validarCorreo(inputCorreo.value);
         const passwordValido = validarPassword(inputPassword.value);
 
+        console.log(`${inputCorreo.value}:${correoValido}`);
+        console.log(`${inputPassword.value}:${passwordValido}`);
+
         if (!correoValido) {
             alert("El formato del correo ingresado es incorrecto");
             return;
@@ -19,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
-        alert("¡FELICIDADES!, rellenaste todo correctamente ;)");
+        alert("¡FELICIDADES!, rellenaste todo correctamente ;)");        
         window.location.href = "index.html";
     });
 });

@@ -13,14 +13,23 @@
         <h1>Formulario de Registro</h1>
         
         <form id="formRegistro">
-            <label for="nombre">Nombre Completo:</label>
-            <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+            <label for="nombre">Nombre(s):</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Manuel">
+
+            <label for="apellidoPat">Apellido Paterno:</label>
+            <input type="text" id="apellidoPat" name="apellidoPat" required placeholder="Ej. Pérez">
+
+            <label for="apellidoMat">Apellido Materno:</label>
+            <input type="text" id="apellidoMat" name="apellidoMat" required placeholder="Ej. Velasco">
 
             <label for="correo">Correo Electrónico:</label>
             <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
 
             <label for="telefono">Teléfono (10 dígitos):</label>
             <input type="tel" id="telefono" name="telefono" required placeholder="Ej. 9511234567">
+
+            <label for="codigoPostal">Código Postal:</label>
+            <input type="number" id="codigoPostal" name="codigoPostal" required placeholder="Ej. 12345">
 
             <label for="fechaNac">Fecha de Nacimiento:</label>
             <input type="date" id="fechaNac" name="fechaNac" required>
